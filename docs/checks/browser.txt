@@ -1,0 +1,14 @@
+OK overview
+OK monitors
+OK changes
+OK analytics
+OK settings
+OK editor
+OK mobile
+OK empty
+OK baseline
+OK noise
+OK changed
+OK multiple
+OK loading, keyboard, 101 history entries, rejected state and recovery
+OK controls, settings, offline backup, escaping, filters, 35 responsive layouts, no JS errors

@@ -1,0 +1,542 @@
+[
+  {
+    "id": "P01",
+    "group": "Шум",
+    "expected": 0,
+    "reason": "Ротация баннера",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><div class='banner'>Купить 17 билетов</div><p>Расписание занятий</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><div class='banner'>Промокод 35</div><p>Расписание занятий</p></main></body></html>"
+  },
+  {
+    "id": "P02",
+    "group": "Шум",
+    "expected": 0,
+    "reason": "Смена рекламной цены",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Ноутбук 65 000 ₽</p><div class='ad'>Планшет 20 000 ₽</div></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Ноутбук 65 000 ₽</p><div class='ad'>Планшет 21 000 ₽</div></main></body></html>"
+  },
+  {
+    "id": "P03",
+    "group": "Шум",
+    "expected": 0,
+    "reason": "Изменена навигация",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><nav>Вход</nav><p>Расписание сеансов</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><nav>Личный кабинет</nav><p>Расписание сеансов</p></main></body></html>"
+  },
+  {
+    "id": "P04",
+    "group": "Шум",
+    "expected": 0,
+    "reason": "Согласие на cookies",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Наука</p><aside class='cookie-banner'>Понятно</aside></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Наука</p><aside class='cookie-banner'>Принять всё</aside></main></body></html>"
+  },
+  {
+    "id": "P05",
+    "group": "Шум",
+    "expected": 0,
+    "reason": "Смена скрипта",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Экзамены</p><script>v=3</script></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Экзамены</p><script>v=4</script></main></body></html>"
+  },
+  {
+    "id": "P06",
+    "group": "Шум",
+    "expected": 0,
+    "reason": "Изменился стиль сайта",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><style>p{color:red}</style><p>Доступ открыт</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><style>p{color:blue}</style><p>Доступ открыт</p></main></body></html>"
+  },
+  {
+    "id": "P07",
+    "group": "Шум",
+    "expected": 0,
+    "reason": "Смена содержимого комментария",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Программа курса</p><!-- build 12 --></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Программа курса</p><!-- build 13 --></main></body></html>"
+  },
+  {
+    "id": "P08",
+    "group": "Шум",
+    "expected": 0,
+    "reason": "Данные в скрытом поле",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Каталог</p><p hidden>Черновик 12</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Каталог</p><p hidden>Черновик 13</p></main></body></html>"
+  },
+  {
+    "id": "P09",
+    "group": "Вёрстка",
+    "expected": 0,
+    "reason": "Новый CSS-класс",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p class='small'>Курс анализа</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p class='big'>Курс анализа</p></main></body></html>"
+  },
+  {
+    "id": "P10",
+    "group": "Вёрстка",
+    "expected": 0,
+    "reason": "Выделение даты полужирным",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Дедлайн 01.03.2027</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Дедлайн <b>01.03.2027</b></p></main></body></html>"
+  },
+  {
+    "id": "P11",
+    "group": "Вёрстка",
+    "expected": 0,
+    "reason": "Пробелы HTML",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Занятие в 10:00</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p> Занятие    в     10:00  </p></main></body></html>"
+  },
+  {
+    "id": "P12",
+    "group": "Вёрстка",
+    "expected": 0,
+    "reason": "Тип пробела в сумме",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Цена 2 990 руб.</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Цена 2&nbsp;990 руб.</p></main></body></html>"
+  },
+  {
+    "id": "P13",
+    "group": "Вёрстка",
+    "expected": 0,
+    "reason": "Регистр заголовка",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><h2>ПРИЁМ ЗАЯВОК</h2></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><h2>Приём заявок</h2></main></body></html>"
+  },
+  {
+    "id": "P14",
+    "group": "Вёрстка",
+    "expected": 0,
+    "reason": "Смена вида кавычек",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Кружок «Наука»</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Кружок “Наука”</p></main></body></html>"
+  },
+  {
+    "id": "P15",
+    "group": "Перефразирование",
+    "expected": 0,
+    "reason": "Перестановка слов",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Сегодня открыта регистрация на семинар</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Регистрация на семинар открыта сегодня</p></main></body></html>"
+  },
+  {
+    "id": "P16",
+    "group": "Перефразирование",
+    "expected": 0,
+    "reason": "Синонимы времени начала",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Лекция начнётся в 12:00</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Лекция стартует в 12:00</p></main></body></html>"
+  },
+  {
+    "id": "P17",
+    "group": "Перефразирование",
+    "expected": 0,
+    "reason": "Синонимы стоимости",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Стоимость билета 350 рублей</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Цена билета 350 рублей</p></main></body></html>"
+  },
+  {
+    "id": "P18",
+    "group": "Перефразирование",
+    "expected": 0,
+    "reason": "Одинаковое сообщение разными словами",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>На курс больше нет мест</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Набор на курс завершён из-за отсутствия свободных мест</p></main></body></html>"
+  },
+  {
+    "id": "P19",
+    "group": "Перефразирование",
+    "expected": 0,
+    "reason": "Уточнение тона без факта",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Заявки принимаются до пятницы</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Пожалуйста, направьте заявку до пятницы</p></main></body></html>"
+  },
+  {
+    "id": "P20",
+    "group": "Перефразирование",
+    "expected": 0,
+    "reason": "Перестройка фразы",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>В среду состоится семинар</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Семинар состоится в среду</p></main></body></html>"
+  },
+  {
+    "id": "P21",
+    "group": "Интересы",
+    "expected": 0,
+    "reason": "Цена не относится к доставке",
+    "interests": "доставка",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Цена 150 ₽</p><p>Доставка завтра</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Цена 140 ₽</p><p>Доставка завтра</p></main></body></html>"
+  },
+  {
+    "id": "P22",
+    "group": "Интересы",
+    "expected": 0,
+    "reason": "Другая дисциплина",
+    "interests": "алгебра, Python",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Алгебра 9:00</p><p>Анализ 13:00</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Алгебра 9:00</p><p>Анализ 14:00</p></main></body></html>"
+  },
+  {
+    "id": "P23",
+    "group": "Интересы",
+    "expected": 0,
+    "reason": "Обновление другого раздела",
+    "interests": "стипендия",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Набор в клуб</p><p>День открытых дверей</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>День открытых дверей</p></main></body></html>"
+  },
+  {
+    "id": "P24",
+    "group": "Интересы",
+    "expected": 0,
+    "reason": "Вне выбранной темы",
+    "interests": "зачёт",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Летняя практика</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Летняя практика</p><p>Каникулы с 1 июля</p></main></body></html>"
+  },
+  {
+    "id": "P25",
+    "group": "Интересы",
+    "expected": 0,
+    "reason": "Другое мероприятие",
+    "interests": "лекция",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Доклады в среду</p><p>Лекция в 15:00</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Доклады в пятницу</p><p>Лекция в 15:00</p></main></body></html>"
+  },
+  {
+    "id": "P26",
+    "group": "Порядок",
+    "expected": 0,
+    "reason": "Те же новости в другом порядке",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Открыт музей</p><p>Вышла статья</p><p>Лекция перенесена</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Вышла статья</p><p>Лекция перенесена</p><p>Открыт музей</p></main></body></html>"
+  },
+  {
+    "id": "P27",
+    "group": "Порядок",
+    "expected": 0,
+    "reason": "Сортировка независимых карточек",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Книга А 400 ₽</p><p>Книга Б 600 ₽</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Книга Б 600 ₽</p><p>Книга А 400 ₽</p></main></body></html>"
+  },
+  {
+    "id": "P28",
+    "group": "Контроль",
+    "expected": 0,
+    "reason": "Идентичные страницы",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>День науки</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>День науки</p></main></body></html>"
+  },
+  {
+    "id": "P29",
+    "group": "Контроль",
+    "expected": 0,
+    "reason": "Совпадение чисел",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Курс 2026 года</p><p>10:00</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Курс 2026 года</p><p>10:00</p></main></body></html>"
+  },
+  {
+    "id": "P30",
+    "group": "Вёрстка",
+    "expected": 0,
+    "reason": "Знак препинания в анонсе",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Сегодня встреча.</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Сегодня встреча!</p></main></body></html>"
+  },
+  {
+    "id": "P31",
+    "group": "Числа",
+    "expected": 1,
+    "reason": "Одна цифра в длинной строке",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Цена нового билета на вечернюю экскурсию по кампусу университета для студентов составляет 450 рублей</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Цена нового билета на вечернюю экскурсию по кампусу университета для студентов составляет 490 рублей</p></main></body></html>"
+  },
+  {
+    "id": "P32",
+    "group": "Числа",
+    "expected": 1,
+    "reason": "Минуты занятия",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Математика 12:15</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Математика 12:30</p></main></body></html>"
+  },
+  {
+    "id": "P33",
+    "group": "Числа",
+    "expected": 1,
+    "reason": "Смена даты дедлайна",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Подать до 12.02.2027</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Подать до 21.02.2027</p></main></body></html>"
+  },
+  {
+    "id": "P34",
+    "group": "Числа",
+    "expected": 1,
+    "reason": "Минус вместо плюса",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Прогноз +5 °C</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Прогноз −5 °C</p></main></body></html>"
+  },
+  {
+    "id": "P35",
+    "group": "Числа",
+    "expected": 1,
+    "reason": "Изменение тысяч",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Цена 19 990 ₽</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Цена 20 990 ₽</p></main></body></html>"
+  },
+  {
+    "id": "P36",
+    "group": "Числа",
+    "expected": 1,
+    "reason": "Копейки",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Итого 499,90 руб.</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Итого 499,99 руб.</p></main></body></html>"
+  },
+  {
+    "id": "P37",
+    "group": "Числа",
+    "expected": 1,
+    "reason": "Изменилась версия",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Python 3.12.2 доступен</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Python 3.12.3 доступен</p></main></body></html>"
+  },
+  {
+    "id": "P38",
+    "group": "Числа",
+    "expected": 1,
+    "reason": "Поменялись значения местами",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Утро 9:00, вечер 18:00</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Утро 18:00, вечер 9:00</p></main></body></html>"
+  },
+  {
+    "id": "P39",
+    "group": "Числа",
+    "expected": 1,
+    "reason": "Доля скидки",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Скидка 10%</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Скидка 15%</p></main></body></html>"
+  },
+  {
+    "id": "P40",
+    "group": "Числа",
+    "expected": 1,
+    "reason": "Исчезла дата",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Премьера 17 мая</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Премьера в мае</p></main></body></html>"
+  },
+  {
+    "id": "P41",
+    "group": "Вставка",
+    "expected": 1,
+    "reason": "Добавлена новость",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Список новостей</p><p>Конференция</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Список новостей</p><p>Конференция</p><p>Открыта школьная олимпиада</p></main></body></html>"
+  },
+  {
+    "id": "P42",
+    "group": "Вставка",
+    "expected": 1,
+    "reason": "Важно второе объявление",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Участникам турнира</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Участникам турнира</p><p>Перенос финала</p></main></body></html>"
+  },
+  {
+    "id": "P43",
+    "group": "Вставка",
+    "expected": 1,
+    "reason": "Обновлён список возможностей",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><ul><li>CSV</li></ul></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><ul><li>CSV</li><li>JSON</li></ul></main></body></html>"
+  },
+  {
+    "id": "P44",
+    "group": "Удаление",
+    "expected": 1,
+    "reason": "Снято объявление",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>События</p><p>Экскурсия по музею</p><p>Фестиваль</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>События</p><p>Фестиваль</p></main></body></html>"
+  },
+  {
+    "id": "P45",
+    "group": "Удаление",
+    "expected": 1,
+    "reason": "Удалён пункт меню столовой",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Меню</p><p>Борщ</p><p>Салат</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Меню</p><p>Салат</p></main></body></html>"
+  },
+  {
+    "id": "P46",
+    "group": "Удаление",
+    "expected": 1,
+    "reason": "Закрылась вакансия",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Вакансии</p><p>Стажёр</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Вакансии</p></main></body></html>"
+  },
+  {
+    "id": "P47",
+    "group": "Статус",
+    "expected": 1,
+    "reason": "Добавлено отрицание",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Сегодня лаборатория работает</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Сегодня лаборатория не работает</p></main></body></html>"
+  },
+  {
+    "id": "P48",
+    "group": "Статус",
+    "expected": 1,
+    "reason": "Доступ прекращён",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Регистрация на открытый семинар исследовательской группы факультета информатики открыта</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Регистрация на открытый семинар исследовательской группы факультета информатики закрыта</p></main></body></html>"
+  },
+  {
+    "id": "P49",
+    "group": "Статус",
+    "expected": 1,
+    "reason": "Отмена мероприятия",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Хакатон состоится</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Хакатон отменён</p></main></body></html>"
+  },
+  {
+    "id": "P50",
+    "group": "Статус",
+    "expected": 1,
+    "reason": "Изменена обязательность",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Посещение по желанию</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Посещение обязательно</p></main></body></html>"
+  },
+  {
+    "id": "P51",
+    "group": "Статус",
+    "expected": 1,
+    "reason": "Отменён запрет",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Вход запрещён</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Вход разрешён</p></main></body></html>"
+  },
+  {
+    "id": "P52",
+    "group": "Интересы",
+    "expected": 1,
+    "reason": "Поиск по старой версии",
+    "interests": "физике",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Семинар по физике</p><p>Сегодня</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Сегодня</p></main></body></html>"
+  },
+  {
+    "id": "P53",
+    "group": "Интересы",
+    "expected": 1,
+    "reason": "Добавление по второй теме",
+    "interests": "стажировка, грант",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Месяц науки</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Месяц науки</p><p>Грант на обучение</p></main></body></html>"
+  },
+  {
+    "id": "P54",
+    "group": "Интересы",
+    "expected": 1,
+    "reason": "Искомый курс",
+    "interests": "PYTHON",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>SQL в пятницу</p><p>Python в среду</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>SQL в пятницу</p><p>Python в субботу</p></main></body></html>"
+  },
+  {
+    "id": "P55",
+    "group": "Несколько",
+    "expected": 1,
+    "reason": "Адрес и время",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Улица Мира</p><p>Начало 18:00</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Улица Ленина</p><p>Начало 17:00</p></main></body></html>"
+  },
+  {
+    "id": "P56",
+    "group": "Несколько",
+    "expected": 1,
+    "reason": "Две новые секции",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Форум</p><p>Секция робототехники</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Форум</p><p>Секция робототехники</p><p>Анализ данных</p><p>Машинное обучение</p></main></body></html>"
+  },
+  {
+    "id": "P57",
+    "group": "Несколько",
+    "expected": 1,
+    "reason": "Цена и удаление скидки",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Цена 600 ₽</p><p>Скидка студентам</p><p>Доставка</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Цена 700 ₽</p><p>Доставка</p></main></body></html>"
+  },
+  {
+    "id": "P58",
+    "group": "Смысл",
+    "expected": 1,
+    "reason": "Смена предмета и объекта",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Кафедра приглашает лабораторию</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Лаборатория приглашает кафедру</p></main></body></html>"
+  },
+  {
+    "id": "P59",
+    "group": "Смысл",
+    "expected": 1,
+    "reason": "Заменён преподаватель",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>Курс читает Иванов</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>Курс читает Петров</p></main></body></html>"
+  },
+  {
+    "id": "P60",
+    "group": "Смысл",
+    "expected": 1,
+    "reason": "Другое здание в длинном объявлении",
+    "interests": "",
+    "old": "<!doctype html><html lang=\"ru\"><body><main><p>В связи с ремонтом занятия по высшей математике для всех учебных групп пройдут на этой неделе в южном корпусе</p></main></body></html>",
+    "new": "<!doctype html><html lang=\"ru\"><body><main><p>В связи с ремонтом занятия по высшей математике для всех учебных групп пройдут на этой неделе в северном корпусе</p></main></body></html>"
+  }
+]

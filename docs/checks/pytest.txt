@@ -1,0 +1,19 @@
+........................................................................ [ 51%]
+....................................................................     [100%]
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.12.16-final-0 _______________
+
+Name                               Stmts   Miss  Cover   Missing
+----------------------------------------------------------------
+src/smartwebtracker/__init__.py        0      0   100%
+src/smartwebtracker/__main__.py       62     14    77%   41, 52, 71-81, 90
+src/smartwebtracker/analysis.py       93      0   100%
+src/smartwebtracker/bot.py           125      4    97%   56, 197-201
+src/smartwebtracker/extractor.py      47      0   100%
+src/smartwebtracker/fetcher.py       210     15    93%   34-36, 44, 83, 100-102, 140, 151-152, 208, 235, 247, 253
+src/smartwebtracker/service.py       136      4    97%   115, 129, 133, 211
+src/smartwebtracker/storage.py        71      0   100%
+src/smartwebtracker/web.py            77      2    97%   101, 104
+----------------------------------------------------------------
+TOTAL                                821     39    95%
+140 passed in 4.40s

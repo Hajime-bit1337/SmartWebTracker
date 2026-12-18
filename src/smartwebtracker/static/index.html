@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0d0e10">
+  <title>SmartWebTracker</title>
+  <link rel="icon" href="/static/mark.svg">
+  <link rel="stylesheet" href="/static/tokens.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <script type="module" src="/static/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Перейти к содержимому</a>
+  <aside class="rail">
+    <a class="brand" href="#overview"><img src="/static/mark.svg" width="27" height="27" alt="">SmartWebTracker</a>
+    <nav aria-label="Основное меню"></nav>
+    <div class="foot">
+      <a href="#settings" id="integration"></a>
+      <span class="connection"><i></i><span id="connection">Подключение…</span></span>
+    </div>
+  </aside>
+  <main>
+    <header class="top">
+      <h1 id="page-title">Обзор</h1>
+      <div class="tools">
+        <span id="updated"></span>
+        <button id="refresh" class="icon" aria-label="Обновить данные"></button>
+        <button id="new" class="primary" disabled>Добавить монитор</button>
+      </div>
+    </header>
+    <div id="offline" role="alert" hidden>Нет соединения с сервисом. Проверьте запуск приложения и обновите данные.</div>
+    <div id="content" tabindex="-1"><p class="muted">Загрузка данных…</p></div>
+  </main>
+  <dialog id="editor" aria-labelledby="modal-title"></dialog>
+  <div id="toast" role="status" hidden></div>
+  <noscript>Для доступа к панели разрешите JavaScript в браузере.</noscript>
+</body>
+</html>

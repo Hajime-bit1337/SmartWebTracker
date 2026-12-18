@@ -1,0 +1,5 @@
+check 1 baseline 0 events
+check 2 unchanged 0 events
+check 3 changed 1 events
+check 4 changed 2 events
+OK container UID 11001 network none, read-only, tmpfs, all capabilities dropped

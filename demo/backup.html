@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Резервная демонстрация · SmartWebTracker</title>
+  <style>
+    :root {
+      color-scheme: only dark; scrollbar-color: #494e55 #121315;
+      --ink: #ededef;
+      --muted: #a9aeb6;
+      --accent: #80dfbd;
+      --line: #2c2f34;
+      font: 16px/1.5 "Inter", "Segoe UI", "Open Sans", system-ui, sans-serif;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink);
+      background: #0e0f11;
+    }
+    * { box-sizing: border-box; }
+    body, p, h1, figure { margin: 0; }
+    button, a { color: inherit; }
+    button { font: inherit; border: 0; padding: 0; background: none; cursor: pointer; }
+    button:focus-visible, a:focus-visible { outline: 3px solid #80dfbd; outline-offset: 4px; }
+    .wrap { max-width: 1800px; margin: auto; padding-inline: clamp(18px, 3vw, 58px); }
+    header { background: #17191c; border-bottom: 1px solid var(--line); }
+    header .wrap, .brand, .actions, .status, nav, .zoom-head {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    header .wrap { min-height: 66px; }
+    .brand { letter-spacing: -.035em; font-size: 19px; font-weight: 750; }
+    .brand svg { width: 32px; height: 32px; }
+    header p, .hint, .status { color: var(--muted); font-size: 14px; }
+    main {
+      display: grid; grid-template-columns: minmax(0, 1fr) clamp(280px, 23vw, 370px);
+      gap: clamp(20px, 3vw, 56px); align-items: center; min-height: calc(100svh - 67px);
+      padding-block: 22px;
+    }
+    figure button, img { display: block; width: 100%; }
+    figure button { cursor: zoom-in; border-radius: 6px; }
+    figure img {
+      width: auto; max-width: 100%; max-height: calc(100svh - 116px); margin: auto;
+      border: 1px solid #32363b; border-radius: 6px;
+    }
+    .status { font-weight: 600; }
+    .status b { color: var(--accent); }
+    nav { gap: 7px; margin: 4px 0 18px; }
+    nav button { flex: 1; padding-block: 11px; }
+    nav button::after { display: block; content: ""; height: 5px; background: #33373c; border-radius: 6px; }
+    nav .passed::after { background: #456858; }
+    nav [aria-current]::after, nav button:hover::after { background: var(--accent); }
+    h1 { font-size: clamp(26px, 2.2vw, 38px); line-height: 1.15; letter-spacing: -.035em; }
+    #explanation { margin-top: 16px; }
+    #result { margin-top: 22px; background: #222529; padding: 12px 15px; border-radius: 10px; color: #ededef; font-weight: 650; }
+    #result.event { color: #80dfbd; background: #1a302a; }
+    .actions { margin: 26px 0 14px; }
+    .control { background: #17191c; border: 1px solid #393d42; font-weight: 600; padding: 10px 15px; border-radius: 9px; }
+    .control:hover { background: #272a2e; }
+    .actions button { flex: 1; white-space: nowrap; }
+    .control:disabled { opacity: .46; cursor: default; }
+    #next { background: var(--accent); color: #0c251b; border-color: var(--accent); }
+    #next:hover { background: #9aeacb; }
+    .hint { line-height: 1.55; }
+    dialog { background: #17191c; border: 0; border-radius: 6px; padding: 0; max-width: 96vw; max-height: 94svh; width: 1400px; color: inherit; }
+    dialog::backdrop { background: rgb(4 5 6 / .8); }
+    .zoom-head { position: sticky; top: 0; background: #17191c; padding: 8px 18px; border-bottom: 1px solid var(--line); }
+    .zoom-body { overflow: auto; }
+    .zoom-body img { min-width: 1070px; }
+    @media (max-width: 900px) {
+      main { grid-template-columns: 1fr; min-height: auto; gap: 22px; }
+      aside { width: min(100%, 620px); margin: auto; }
+      figure img { max-height: 48svh; }
+      nav { margin-bottom: 5px; }
+      #explanation, #result, .actions { margin-top: 12px; }
+    }
+    @media (max-width: 560px) {
+      header .wrap { min-height: 57px; flex-wrap: wrap; gap: 0 14px; padding-block: 8px; }
+      .brand { font-size: 16px; gap: 7px; }
+      .brand svg { width: 26px; height: 26px; }
+      header p, .hint { font-size: 13px; }
+      main { padding-block: 16px; gap: 16px; }
+      .zoom-head { font-size: 14px; }
+      .zoom-head .control { padding: 6px 9px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="brand">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+<path d="M3 19V9a5 5 0 0 1 5-5h16a5 5 0 0 1 5 5v4M29 17v6a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5" stroke="#78dfba" stroke-width="2.5"/>
+<path d="M2 19h8l4-9 5 12 4-9h7" stroke="#78dfba" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></svg>
+        SmartWebTracker
+      </div>
+      <p>Резервный показ</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <figure>
+      <button id="enlarge" aria-label="Увеличить снимок панели" aria-haspopup="dialog">
+        <img id="shot" src="../docs/screenshots/baseline.png" alt="Первая проверка расписания. История пока пуста.">
+      </button>
+    </figure>
+    <aside aria-label="Пояснение к снимку">
+      <div class="status"><span>Снимки реального запуска</span><b id="counter">1 / 4</b></div>
+      <nav aria-label="Перейти к снимку">
+        <button aria-label="1. Исходная версия" aria-current="step"></button>
+        <button aria-label="2. Изменение рекламы"></button>
+        <button aria-label="3. Перенос занятия"></button>
+        <button aria-label="4. Две правки"></button>
+      </nav>
+      <div aria-live="polite" aria-atomic="true">
+        <h1 id="heading">Исходное расписание</h1>
+        <p id="explanation">Добавили страницу с расписанием. Сервис запомнил время занятия и аудиторию. Следующую версию он сравнит с этим снимком.</p>
+        <p id="result">10:00 · аудитория 301</p>
+      </div>
+      <div class="actions">
+        <button id="prev" class="control" disabled>← Назад</button>
+        <button id="next" class="control">Далее →</button>
+      </div>
+      <p class="hint">Листайте клавишами ← и →. Нажмите на снимок, чтобы рассмотреть детали.</p>
+      <noscript>
+        <p>Другие снимки доступны по ссылкам
+          <a href="../docs/screenshots/noise.png">реклама</a>,
+          <a href="../docs/screenshots/changed.png">перенос</a>,
+          <a href="../docs/screenshots/multiple.png">две правки</a>.
+        </p>
+      </noscript>
+    </aside>
+  </main>
+  <dialog id="zoom" aria-labelledby="zoom-title">
+    <div class="zoom-head">
+      <strong id="zoom-title"></strong>
+      <button id="close" class="control" autofocus>Закрыть ×</button>
+    </div>
+    <div class="zoom-body"><img id="full" alt=""></div>
+  </dialog>
+  <script>
+    "use strict";
+    const byId = id => document.getElementById(id);
+    const shot = byId("shot");
+    const dialog = byId("zoom");
+    const steps = [...document.querySelectorAll("nav button")];
+    const frames = [
+      ["baseline", byId("heading").textContent, byId("explanation").textContent,
+        byId("result").textContent, shot.alt],
+      ["noise", "Изменилась только реклама",
+        "Скидка выросла с 10% до 30%. Рекламный блок исчез при очистке HTML, поэтому текст расписания совпал с предыдущей версией.",
+        "2 проверки · 0 событий",
+        "После второй проверки у страницы статус «Без изменений». История пуста."],
+      ["changed", "Занятие перенесли",
+        "Поменялось только время начала пары. Числовое правило сохранило эту правку, хотя остальные слова в строке совпали. В истории видны оба значения.",
+        "10:00 → 12:30",
+        "Первая запись в истории. Занятие по Python перенесли с 10:00 на 12:30."],
+      ["multiple", "Две правки за одну проверку",
+        "Аудитория изменилась с 301 на 405. Появилось объявление об открытом семинаре. Обе правки вошли в одно новое событие, а предыдущая запись осталась в истории.",
+        "4 проверки · 2 события",
+        "Верхняя запись объединяет замену аудитории и объявление. Ниже сохранён перенос занятия."]
+    ];
+    let current = 0;
+    function show(index) {
+      if (index < 0 || index >= frames.length) return;
+      current = index;
+      const [file, title, paragraph, result, alt] = frames[index];
+      shot.src = "../docs/screenshots/" + file + ".png";
+      shot.alt = alt;
+      byId("heading").textContent = title;
+      byId("explanation").textContent = paragraph;
+      byId("result").textContent = result;
+      byId("result").classList.toggle("event", index >= 2);
+      byId("counter").textContent = (index + 1) + " / " + frames.length;
+      byId("prev").disabled = index === 0;
+      byId("next").textContent = index === frames.length - 1 ? "Сначала ↺" : "Далее →";
+      steps.forEach((step, position) => {
+        if (index === position) step.setAttribute("aria-current", "step");
+        else step.removeAttribute("aria-current");
+        step.classList.toggle("passed", position < index);
+      });
+      if (dialog.open) fillZoom();
+    }
+    function fillZoom() {
+      byId("zoom-title").textContent = frames[current][1];
+      byId("full").src = shot.src;
+      byId("full").alt = shot.alt;
+      dialog.scrollTop = 0;
+      document.querySelector(".zoom-body").scrollLeft = 0;
+    }
+    byId("prev").onclick = () => show(current - 1);
+    byId("next").onclick = () => show((current + 1) % frames.length);
+    steps.forEach((step, index) => { step.onclick = () => show(index); });
+    byId("enlarge").onclick = () => { fillZoom(); dialog.showModal(); };
+    byId("close").onclick = () => dialog.close();
+    document.addEventListener("keydown", event => {
+      if (event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
+      if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+        event.preventDefault();
+        show(current + (event.key === "ArrowRight" ? 1 : -1));
+      }
+    });
+  </script>
+</body>
+</html>

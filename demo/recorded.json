@@ -1,0 +1,92 @@
+{
+  "pages": [
+    {
+      "id": 1,
+      "title": "Расписание занятий",
+      "url": "demo://schedule",
+      "interval": 60,
+      "interests": "",
+      "sensitivity": 0.5,
+      "active": true,
+      "stage": 2,
+      "checked_at": "2026-12-17T20:56:59.250461+00:00",
+      "next_at": "2026-12-17T21:56:59.250461+00:00",
+      "status": "changed",
+      "error": "",
+      "checks": 3
+    }
+  ],
+  "history": [
+    {
+      "id": 1,
+      "page_id": 1,
+      "title": "Расписание занятий",
+      "url": "demo://schedule",
+      "created_at": "2026-12-17T20:56:59.250461+00:00",
+      "summary": "Изменения • Расписание занятий\n2026-12-17T20:56:59.250461+00:00\ndemo://schedule\n\nИзменились числа\nБыло: Программирование на Python · 10:00 · аудитория 301\nСтало: Программирование на Python · 12:30 · аудитория 301",
+      "changes": [
+        {
+          "before": "Программирование на Python · 10:00 · аудитория 301",
+          "after": "Программирование на Python · 12:30 · аудитория 301",
+          "reason": "Изменились числа",
+          "score": 1
+        }
+      ]
+    }
+  ],
+  "telegram": false,
+  "settings": {
+    "interval": 60,
+    "sensitivity": 0.5,
+    "interests": "",
+    "notifications": true
+  },
+  "pending": 0,
+  "analytics": {
+    "checks": 3,
+    "baseline": 1,
+    "unchanged": 1,
+    "changed": 1,
+    "filtered": 0,
+    "error": 0,
+    "avg_ms": 1.1785046666666668,
+    "by_page": [
+      {
+        "page_id": 1,
+        "checks": 3,
+        "baseline": 1,
+        "unchanged": 1,
+        "changed": 1,
+        "filtered": 0,
+        "error": 0,
+        "avg_ms": 1.1785046666666668
+      }
+    ],
+    "recent": [
+      {
+        "id": 3,
+        "page_id": 1,
+        "title": "Расписание занятий",
+        "checked_at": "2026-12-17T20:56:59.250461+00:00",
+        "status": "changed",
+        "duration_ms": 1.217637
+      },
+      {
+        "id": 2,
+        "page_id": 1,
+        "title": "Расписание занятий",
+        "checked_at": "2026-12-17T20:56:56.800070+00:00",
+        "status": "unchanged",
+        "duration_ms": 1.355284
+      },
+      {
+        "id": 1,
+        "page_id": 1,
+        "title": "Расписание занятий",
+        "checked_at": "2026-12-17T20:56:54.320013+00:00",
+        "status": "baseline",
+        "duration_ms": 0.962593
+      }
+    ]
+  }
+}

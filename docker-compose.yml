@@ -1,0 +1,25 @@
+services:
+  tracker:
+    build: .
+    image: localhost/smartwebtracker:1.1.0
+    stop_grace_period: 15s
+    ports:
+      - "127.0.0.1:8765:8765"
+    volumes:
+      - tracker-data:/app/data
+    environment:
+      TELEGRAM_BOT_TOKEN: ${TELEGRAM_BOT_TOKEN:-}
+      TELEGRAM_CHAT_ID: ${TELEGRAM_CHAT_ID:-}
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://127.0.0.1:8765/api/state',timeout=3).close()"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+volumes:
+  tracker-data:
